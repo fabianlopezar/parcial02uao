@@ -1,0 +1,16 @@
+:root {
+  --ion-color-primary: #2563eb;
+  --ion-color-primary-rgb: 37, 99, 235;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #2157cf;
+  --ion-color-primary-tint: #3b73ed;
+
+  --ion-color-success: #16a34a;
+  --ion-color-warning: #ca8a04;
+  --ion-color-danger: #dc2626;
+}
+
+body {
+  background: var(--ion-background-color, #f4f5f8);
+}
